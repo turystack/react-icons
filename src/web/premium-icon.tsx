@@ -1,0 +1,5 @@
+import { Crown } from '@solar-icons/react-perf/Outline'
+
+import { createIcon } from './create-icon.js'
+
+export const PremiumIcon = createIcon('icon-premium', Crown)

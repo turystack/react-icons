@@ -1,0 +1,47 @@
+name: Build
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+
+      - name: Install Dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Most of src/ is generated from scripts/. Editing the mapping and
+      # forgetting to regenerate would otherwise pass every other check and
+      # ship a set that does not match what the mapping says.
+      - name: Generated Icons Sync
+        run: |
+          pnpm generate
+          if ! git diff --quiet; then
+            echo "::error::src/ is out of date — run 'pnpm generate' and commit the result."
+            git diff --stat
+            exit 1
+          fi
+
+      - name: Build
+        run: pnpm build
