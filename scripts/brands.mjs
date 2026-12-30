@@ -26,10 +26,12 @@
  * TikTok belongs here for a different reason: its real mark is cyan, magenta
  * and black, but Simple Icons only carries the black silhouette. Rendering
  * that silhouette adaptively is honest; inventing the other two colours is not.
+ * Google Play is the same case: four colours in the store, one dark grey here.
  */
 export const MONOCHROME_BRANDS = new Set([
 	'Apple',
 	'GitHub',
+	'GooglePlay',
 	'Threads',
 	'TikTok',
 	'XSocial',
@@ -71,6 +73,9 @@ export const BRANDS = {
 	// Media
 	spotify: 'Spotify',
 	twitch: 'Twitch',
+
+	// App stores (Apple is above)
+	googleplay: 'GooglePlay',
 
 	// Payments
 	mercadopago: 'MercadoPago',

@@ -203,7 +203,10 @@ export const CURATED = {
 	// ── places & travel ───────────────────────────────────────────────────
 	Bike: 'Bicycling',
 	Briefcase: 'Case',
+	Building: 'Buildings',
 	Building2: 'Buildings2',
+	GraduationCap: 'SquareAcademicCap',
+	Warehouse: 'Garage',
 	Hotel: 'Bed',
 	Locate: '@CurrentLocationIcon',
 	LocateFixed: '@CurrentLocationIcon',

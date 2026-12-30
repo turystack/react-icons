@@ -509,6 +509,11 @@ export const iconManifest: IconManifestEntry[] = [
     source: 'lucide',
   },
   {
+    category: 'building',
+    name: 'BuildingIcon',
+    source: 'lucide',
+  },
+  {
     category: 'ui',
     name: 'BulletedListIcon',
     source: 'semantic',
@@ -1427,6 +1432,21 @@ export const iconManifest: IconManifestEntry[] = [
     category: 'brands',
     name: 'GoogleIcon',
     source: 'brand',
+  },
+  {
+    category: 'brands',
+    name: 'GooglePlayColorIcon',
+    source: 'brand',
+  },
+  {
+    category: 'brands',
+    name: 'GooglePlayIcon',
+    source: 'brand',
+  },
+  {
+    category: 'school',
+    name: 'GraduationCapIcon',
+    source: 'lucide',
   },
   {
     category: 'settings',
@@ -3281,6 +3301,11 @@ export const iconManifest: IconManifestEntry[] = [
   {
     category: 'ui',
     name: 'WandSparklesIcon',
+    source: 'lucide',
+  },
+  {
+    category: 'building',
+    name: 'WarehouseIcon',
     source: 'lucide',
   },
   {
